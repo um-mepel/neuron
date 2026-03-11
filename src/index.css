@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(100, 100, 140, 0.3) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: rgba(100, 100, 140, 0.3);
+    border-radius: 3px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 100, 140, 0.5);
+  }
+
+  ::selection {
+    background: rgba(137, 180, 250, 0.3);
+  }
+}
+
+@layer components {
+  .cm-editor {
+    height: 100%;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+  }
+
+  .cm-editor .cm-content {
+    padding: 1rem 0;
+  }
+
+  .cm-editor .cm-line {
+    padding: 0 1.5rem;
+  }
+
+  .cm-editor .cm-gutters {
+    background: transparent;
+    border: none;
+  }
+
+  .cm-editor .cm-activeLineGutter,
+  .cm-editor .cm-activeLine {
+    background: rgba(137, 180, 250, 0.05);
+  }
+
+  .cm-editor .cm-cursor {
+    border-left-color: #89b4fa;
+  }
+
+  .cm-editor.cm-focused {
+    outline: none;
+  }
+}
